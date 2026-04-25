@@ -4,9 +4,7 @@
 
 ## Architecture / 架构图
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/fangqiank/PipelinePatternDemo/main/pipeline-architecture.svg" alt="Pipeline Architecture" width="800">
-</p>
+![Pipeline Architecture](pipeline-architecture.svg)
 
 ## Quick Start / 快速开始
 
