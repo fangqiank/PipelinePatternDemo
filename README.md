@@ -4,7 +4,7 @@
 
 ## Architecture / 架构图
 
-![Pipeline Architecture](pipeline-architecture.svg)
+![Pipeline Architecture](pipeline-architecture.png)
 
 ## Quick Start / 快速开始
 
